@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul & Latihan Soal PJOK Kelas 10</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 { margin: 0; font-size: 24px; }
+        h2 { color: var(--primary-color); border-bottom: 2px solid var(--secondary-color); padding-bottom: 8px; }
+        h3 { color: var(--secondary-color); }
+
+        .materi-section {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .materi-section ul {
+            padding-left: 20px;
+        }
+
+        .materi-section li {
+            margin-bottom: 8px;
+        }
+
+        .quiz-section {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .question-card {
+            background: #fdfdfd;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+
+        .question-text {
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .options-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border: 1px solid #dcdde1;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .option-label:hover {
+            background-color: #f1f2f6;
+            border-color: var(--secondary-color);
+        }
+
+        .option-label input {
+            margin-right: 12px;
+        }
+
+        .btn-submit {
+            display: block;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #1a252f;
+        }
+
+        #result-box {
+            display: none;
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .score-pass { background-color: #2ecc71; color: white; }
+        .score-fail { background-color: #e74c3c; color: white; }
+
+        .correct { background-color: #d4edda !important; border-color: #c3e6cb !important; color: #155724; }
+        .incorrect { background-color: #f8d7da !important; border-color: #f5c6cb !important; color: #721c24; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>MEDIA PEMBELAJARAN INTERAKTIF PJOK</h1>
+        <p>Senam Lantai & Senam Ritmik (Irama) | Kelas X SMK</p>
+    </header>
+
+    <section class="materi-section">
+        <h2>Ringkasan Materi Utama</h2>
+        
+        <h3>1. Senam Lantai (Floor Exercise)</h3>
+        <ul>
+            [span_4](start_span)<li><strong>Roll Depan (Guling Depan):</strong> Dapat diawali dengan dua sikap awal, yaitu jongkok atau berdiri[span_4](end_span). [span_5](start_span)Saat mengguling, bagian tubuh yang menyentuh matras pertama kali setelah tangan adalah <strong>tengkuk</strong>[span_5](end_span).</li>
+            [span_6](start_span)<li><strong>Roll Belakang (Guling Belakang):</strong> Posisi awal badan harus <strong>membelakangi matras</strong>[span_6](end_span). [span_7](start_span)Hambatan umum yang sering terjadi adalah penempatan siku yang terlalu keluar dari garis lebar badan[span_7](end_span).</li>
+            [span_8](start_span)<li><strong>Sikap Lilin:</strong> Gerakan senam lantai yang bertujuan melatih <strong>keseimbangan</strong>[span_8](end_span). [span_9](start_span)Posisi akhir yang benar adalah mengangkat kedua tungkai secara <strong>rapat dan lurus ke atas</strong> dengan topangan tangan pada pinggul[span_9](end_span).</li>
+            [span_10](start_span)<li><strong>Kayang:</strong> Posisi meregang terlentang membusur yang bertumpu pada kedua tangan dan kaki dengan siku dan lutut lurus[span_10](end_span). [span_11](start_span)Kesalahan umum terletak pada penempatan siku yang terlalu melebar keluar[span_11](end_span).</li>
+            [span_12](start_span)<li><strong>Meroda:</strong> Gerakan memutar tubuh ke samping dengan tumpuan secara bergantian pada <strong>kedua tangan</strong> dan kedua kaki[span_12](end_span). [span_13](start_span)Tidak ada fase tangan memegang kaki pada gerakan ini[span_13](end_span).</li>
+        </ul>
+
+        <h3>2. Senam Irama (Aktivitas Ritmik)</h3>
+        <ul>
+            [span_14](start_span)<li><strong>Kategori Gerakan:</strong> Berdasarkan penggunaan oksigen ($O_2$), senam irama tergolong ke dalam kategori senam <strong>aerobik</strong> atau kesegaran jasmani[span_14](end_span).</li>
+            [span_15](start_span)[span_16](start_span)<li><strong>Unsur-Unsur Utama:</strong> Meliputi kontinuitas (kesinambungan gerakan), keluwesan (fleksibilitas), ketepatan irama, keseimbangan, dan kekuatan[span_15](end_span)[span_16](end_span).</li>
+            [span_17](start_span)<li><strong>Irama Musik:</strong> Ketukan yang umum digunakan pada senam aerobik biasanya berbasis <strong>delapan ketukan</strong> ($count\ 8$)[span_17](end_span). [span_18](start_span)Untuk gerakan mengayun lembut namun tidak lambat, musik berirama **Waltz** ($3/4$ atau $4/4$ dalam modifikasi modern) sangat ideal digunakan[span_18](end_span).</li>
+            [span_19](start_span)<li><strong>Metode Pelaksanaan:</strong> Senam massal atau berkelompok dilakukan secara <strong>serempak</strong> menggunakan aba-aba atau ketukan musik agar gerakan tetap rapi dan harmonis[span_19](end_span).</li>
+        </ul>
+    </section>
+
+    <section class="quiz-section">
+        <h2>Evaluasi Mandiri (Pilihan Ganda)</h2>
+        <form id="quizForm">
+            
+            <div class="question-card" data-correct="D">
+                <p class="question-text">1. Indah sedang mengikuti kelas senam irama di pusat kebugaran. Dia ingin tahu berdasarkan penggunaan O2, senam irama termasuk kategori senam...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q1" value="A"> A. Kesegaran jasmani</label>
+                    <label class="option-label"><input type="radio" name="q1" value="B"> B. Ritmik</label>
+                    <label class="option-label"><input type="radio" name="q1" value="C"> C. Ketangkasan</label>
+                    <label class="option-label"><input type="radio" name="q1" value="D"> D. Anaerobic</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">2. Wahyu sedang berlatih untuk melakukan roll depan. Sikap awal yang benar untuk melakukan roll depan dapat dilakukan dengan 2 cara yaitu...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q2" value="A"> A. Sikap jongkok dan berdiri</label>
+                    <label class="option-label"><input type="radio" name="q2" value="B"> B. Sikap jongkok dan berbaring</label>
+                    <label class="option-label"><input type="radio" name="q2" value="C"> C. Sikap berdiri dan terlentang</label>
+                    <label class="option-label"><input type="radio" name="q2" value="D"> D. Sikap jongkok dan terlentang</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">3. Ketika Ina berlatih senam di gym, dia mencoba melakukan gerakan guling ke depan. Bagian tubuh yang mengenai matras terlebih dahulu setelah tangan adalah...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q3" value="A"> A. Tengkuk</label>
+                    <label class="option-label"><input type="radio" name="q3" value="B"> B. Punggung</label>
+                    <label class="option-label"><input type="radio" name="q3" value="C"> C. Tangan</label>
+                    <label class="option-label"><input type="radio" name="q3" value="D"> D. Kepala</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="D">
+                <p class="question-text">4. Joko sedang mengikuti kelas kebugaran di gym. Instruktur mengajarkan kombinasi antara gerakan ringan (low) dan keras (high). Apa istilah yang tepat?</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q4" value="A"> A. Discorobic</label>
+                    <label class="option-label"><input type="radio" name="q4" value="B"> B. Low impact</label>
+                    <label class="option-label"><input type="radio" name="q4" value="C"> C. Rockrobic</label>
+                    <label class="option-label"><input type="radio" name="q4" value="D"> D. High impact</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="E">
+                <p class="question-text">5. Rahman menunjukan kelentukan, keseimbangan, keluwesan, fleksibilitas, kontinuitas, dan ketepatan irama. Hal ini merupakan bagian dari...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q5" value="A"> A. Manfaat</label>
+                    <label class="option-label"><input type="radio" name="q5" value="B"> B. Kelebihan</label>
+                    <label class="option-label"><input type="radio" name="q5" value="C"> C. Faktor-faktor</label>
+                    <label class="option-label"><input type="radio" name="q5" value="E"> E. Unsur-unsur</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="D">
+                <p class="question-text">6. Berikut ini adalah alat-alat yang lazim digunakan dalam kompetisi senam irama resmi, KECUALI...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q6" value="A"> A. Hoops (Simpai)</label>
+                    <label class="option-label"><input type="radio" name="q6" value="B"> B. Ropes (Tali)</label>
+                    <label class="option-label"><input type="radio" name="q6" value="C"> C. Ribbons (Pita)</label>
+                    <label class="option-label"><input type="radio" name="q6" value="D"> D. Rule (Penggaris)</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">7. Rina mempersiapkan kompetisi senam ritmik. Berikut ini yang BUKAN merupakan unsur dasar senam irama adalah...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q7" value="A"> A. Pemanasan</label>
+                    <label class="option-label"><input type="radio" name="q7" value="B"> B. Koordinasi</label>
+                    <label class="option-label"><input type="radio" name="q7" value="C"> C. Keluwesan</label>
+                    <label class="option-label"><input type="radio" name="q7" value="D"> D. Ketepatan irama</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="E">
+                <p class="question-text">8. Aktivitas ritmik yang dipelajari Ratna dengan iringan musik termasuk ke dalam cabang olahraga...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q8" value="A"> A. Bela diri</label>
+                    <label class="option-label"><input type="radio" name="q8" value="B"> B. Olahraga air</label>
+                    <label class="option-label"><input type="radio" name="q8" value="C"> C. Atletik</label>
+                    <label class="option-label"><input type="radio" name="q8" value="E"> E. Senam</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="B">
+                <p class="question-text">9. Faisal sering mengalami kesulitan saat guling belakang. Kesalahan umum yang paling sering terjadi adalah...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q9" value="A"> A. Sikap kepala terlalu menengadah</label>
+                    <label class="option-label"><input type="radio" name="q9" value="B"> B. Penempatan siku-siku tangan terlalu keluar garis lebar badan</label>
+                    <label class="option-label"><input type="radio" name="q9" value="C"> C. Siswa terlalu cepat/kuat menolak</label>
+                    <label class="option-label"><input type="radio" name="q9" value="D"> D. Mendarat menggunakan lutut</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">10. Juri memperhatikan unsur penampilan senam irama Sari. Unsur inti senam ritmik tersebut meliputi...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q10" value="A"> A. Ketepatan irama, keluwesan, kesinambungan gerakan</label>
+                    <label class="option-label"><input type="radio" name="q10" value="B"> B. Kecepatan, keluwesan, ketepatan irama</label>
+                    <label class="option-label"><input type="radio" name="q10" value="C"> C. Keseimbangan, kesinambungan gerakan, kekuatan</label>
+                    <label class="option-label"><input type="radio" name="q10" value="D"> D. Kekuatan, kecepatan, ketepatan irama</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="C">
+                <p class="question-text">11 (Asli Soal 15). Angga sedang mencoba gerakan sikap lilin. Gerakan sikap lilin bertujuan utama melatih...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q15" value="A"> A. Kelincahan</label>
+                    <label class="option-label"><input type="radio" name="q15" value="B"> B. Daya tahan</label>
+                    <label class="option-label"><input type="radio" name="q15" value="C"> C. Keseimbangan</label>
+                    <label class="option-label"><input type="radio" name="q15" value="D"> D. Kekuatan</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="E">
+                <p class="question-text">12 (Asli Soal 30). Wawan berlatih sikap lilin. Posisi kedua tungkai kaki yang benar harus...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q30" value="A"> A. Direnggangkan</label>
+                    <label class="option-label"><input type="radio" name="q30" value="B"> B. Ditekuk sedikit</label>
+                    <label class="option-label"><input type="radio" name="q30" value="E"> E. Lurus ke atas rapat</label>
+                    <label class="option-label"><input type="radio" name="q30" value="D"> D. Dibengkokkan</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">13 (Asli Soal 34). Posisi terlentang membusur, bertumpu pada kedua tangan dan kaki dengan posisi siku dan lutut lurus dinamakan gerakan...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q34" value="A"> A. Kayang</label>
+                    <label class="option-label"><input type="radio" name="q34" value="B"> B. Meroda</label>
+                    <label class="option-label"><input type="radio" name="q34" value="C"> C. Hand stand</label>
+                    <label class="option-label"><input type="radio" name="q34" value="D"> D. Salto</label>
+                </div>
+            </div>
+
+            <div class="question-card" data-correct="A">
+                <p class="question-text">14 (Asli Soal 38). Saat Nisa bersiap melakukan gerakan mengguling ke belakang, posisi badan yang benar adalah...</p>
+                <div class="options-group">
+                    <label class="option-label"><input type="radio" name="q38" value="A"> A. Membelakangi matras</label>
+                    <label class="option-label"><input type="radio" name="q38" value="B"> B. Menghadap matras</label>
+                    <label class="option-label"><input type="radio" name="q38" value="C"> C. Di samping matras</label>
+                    <label class="option-label"><input type="radio" name="q38" value="D"> D. Menyilang matras</label>
+                </div>
+            </div>
+
+            <button type="button" class="btn-submit" onclick="checkAnswers()">Kirim & Cek Hasil</button>
+        </form>
+
+        <div id="result-box"></div>
+    </section>
+</div>
+
+<script>
+    function checkAnswers() {
+        const cards = document.querySelectorAll('.question-card');
+        let correctCount = 0;
+        let totalQuestions = cards.length;
+
+        cards.forEach((card) => {
+            const correctAnswer = card.getAttribute('data-correct');
+            const selectedInput = card.querySelector('input-group input:checked') || card.querySelector('input:checked');
+            const labels = card.querySelectorAll('.option-label');
+
+            // Reset classes
+            labels.forEach(label => {
+                label.classList.remove('correct', 'incorrect');
+            });
+
+            if (selectedInput) {
+                const userAnswer = selectedInput.value;
+                if (userAnswer === correctAnswer) {
+                    correctCount++;
+                    selectedInput.parentElement.classList.add('correct');
+                } else {
+                    selectedInput.parentElement.classList.add('incorrect');
+                    // Tunjukkan jawaban yang benar
+                    labels.forEach(label => {
+                        if(label.innerText.trim().startsWith(correctAnswer)) {
+                            label.classList.add('correct');
+                        }
+                    });
+                }
+            } else {
+                // Jika belum dijawab, highlight jawaban benarnya saja
+                labels.forEach(label => {
+                    if(label.innerText.trim().startsWith(correctAnswer)) {
+                        label.classList.add('correct');
+                    }
+                });
+            }
+        });
+
+        // Hitung Nilai Akhir
+        const finalScore = Math.round((correctCount / totalQuestions) * 100);
+        const resultBox = document.getElem
